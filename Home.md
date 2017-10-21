@@ -2,6 +2,7 @@ Welcome to the looper wiki!
 
 ![](https://github.com/fienhub/looper/blob/master/photos/DSC_1401.jpg)
 
+
 # history
 * 20170918 - idea
 * 20171002 - alpha version frontpanel and casing ordered (schaeffer/berlin and snijlab/rotterdam)
@@ -11,9 +12,12 @@ Welcome to the looper wiki!
 * all solderering and electronics inside the box
 * programming
 
+![](https://github.com/fienhub/looper/blob/master/photos/DSC_1402.jpg)
 
 # concept
 * looper with "effects" : loop dis-integration, wow/flutter, glitch delay, granular synthesis
 * copy working loop to one of the 4 buffers
 * create new loop, mix/pan all loops to stereo output (maybe individual loop out)
 
+![](https://github.com/fienhub/looper/blob/master/photos/DSC_1403.jpg)
+![](https://github.com/fienhub/looper/blob/master/photos/DSC_1408.jpg)
